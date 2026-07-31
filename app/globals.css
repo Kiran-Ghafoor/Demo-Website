@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Instrument Serif", serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #F7F8F8;
+  color: #5F6368;
+}
+
+/* Boarding-pass signature card divider */
+.pass-divider {
+  position: relative;
+  margin: 0 22px;
+  border-top: 2px dashed #E1E5E5;
+}
+.pass-divider::before,
+.pass-divider::after {
+  content: "";
+  position: absolute;
+  top: -11px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  z-index: 2;
+}
+.pass-divider::before {
+  left: -33px;
+}
+.pass-divider::after {
+  right: -33px;
+}
+
+/* visible focus states for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #0A7E84;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

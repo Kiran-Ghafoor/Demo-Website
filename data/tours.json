@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "hunza-skardu-6-days",
+    "title": "Hunza & Skardu — 6 Days",
+    "destination": "Gilgit-Baltistan",
+    "region": "Domestic",
+    "airportCode": "ISB → HZE",
+    "durationDays": 6,
+    "priceFrom": 42000,
+    "discountPrice": 34999,
+    "rating": 4.9,
+    "reviewCount": 214,
+    "badge": "Best Seller",
+    "gradient": "from-[#3A5A78] via-[#8AA7BE] to-[#D8C9A3]",
+    "hotelTier": "4-Star Hotels",
+    "highlights": [
+      "Attabad Lake boat ride",
+      "Khunjerab Pass border visit",
+      "Skardu Fort and Shangrila Resort",
+      "Local Balti cuisine dinner"
+    ],
+    "included": [
+      "AC transport throughout",
+      "5 nights hotel stay",
+      "Daily breakfast and dinner",
+      "Dedicated trip coordinator"
+    ],
+    "excluded": ["Lunch", "Personal expenses", "Travel insurance"],
+    "itinerary": [
+      { "day": 1, "title": "Islamabad to Hunza", "description": "Depart early morning, scenic drive along the Karakoram Highway, arrive Hunza by evening." },
+      { "day": 2, "title": "Attabad Lake & Passu Cones", "description": "Boat ride on Attabad Lake, photo stop at Passu Cones, visit Hussaini suspension bridge." },
+      { "day": 3, "title": "Khunjerab Pass", "description": "Day trip to Khunjerab National Park and the Pakistan-China border." },
+      { "day": 4, "title": "Hunza to Skardu", "description": "Transfer to Skardu, check in, evening walk around Skardu Fort." },
+      { "day": 5, "title": "Shangrila & Upper Kachura", "description": "Visit Shangrila Resort and Upper Kachura Lake." },
+      { "day": 6, "title": "Return to Islamabad", "description": "Morning at leisure, drive back to Islamabad, drop-off." }
+    ],
+    "faqs": [
+      { "question": "Is this trip suitable for families?", "answer": "Yes, the itinerary is paced for families with children above 6 years." },
+      { "question": "What is the group size?", "answer": "Groups are capped at 15 travellers per coordinator." }
+    ]
+  },
+  {
+    "slug": "naran-kaghan-shogran-4-days",
+    "title": "Naran, Kaghan & Shogran — 4 Days",
+    "destination": "Khyber Pakhtunkhwa",
+    "region": "Domestic",
+    "airportCode": "ISB → NRN",
+    "durationDays": 4,
+    "priceFrom": 24000,
+    "discountPrice": 18500,
+    "rating": 4.8,
+    "reviewCount": 341,
+    "badge": "Family Pick",
+    "gradient": "from-[#3E4A63] via-[#7C93B0] to-[#DCCBA2]",
+    "hotelTier": "3-Star Hotels",
+    "highlights": [
+      "Saif-ul-Malook Lake jeep ride",
+      "Shogran and Siri Paye meadows",
+      "Kaghan Valley scenic drive"
+    ],
+    "included": ["AC coaster transport", "3 nights hotel stay", "Daily breakfast", "Jeep to Saif-ul-Malook"],
+    "excluded": ["Lunch and dinner", "Personal expenses"],
+    "itinerary": [
+      { "day": 1, "title": "Islamabad to Naran", "description": "Drive to Naran via Balakot, check in and rest." },
+      { "day": 2, "title": "Saif-ul-Malook Lake", "description": "Jeep ride to Saif-ul-Malook, boating and photography." },
+      { "day": 3, "title": "Shogran & Siri Paye", "description": "Chairlift and jeep to Siri Paye meadows." },
+      { "day": 4, "title": "Return to Islamabad", "description": "Morning departure, drop-off by evening." }
+    ],
+    "faqs": [
+      { "question": "Is the road to Saif-ul-Malook included?", "answer": "Yes, the 4x4 jeep transfer is included in the package." }
+    ]
+  },
+  {
+    "slug": "istanbul-cappadocia-7-days",
+    "title": "Istanbul & Cappadocia — 7 Days",
+    "destination": "Turkey",
+    "region": "International",
+    "airportCode": "ISB → IST",
+    "durationDays": 7,
+    "priceFrom": 235000,
+    "discountPrice": 199000,
+    "rating": 4.9,
+    "reviewCount": 98,
+    "badge": "International",
+    "gradient": "from-[#4A3F5B] via-[#8C7BA6] to-[#E3D2AC]",
+    "hotelTier": "5-Star Hotels",
+    "highlights": [
+      "Cappadocia hot air balloon ride",
+      "Bosphorus cruise",
+      "Blue Mosque and Hagia Sophia tour"
+    ],
+    "included": ["Return flights", "6 nights hotel stay", "Daily breakfast", "Airport transfers", "Visa assistance"],
+    "excluded": ["Lunch and dinner", "Personal shopping"],
+    "itinerary": [
+      { "day": 1, "title": "Arrival in Istanbul", "description": "Airport pickup, check in, evening at leisure." },
+      { "day": 2, "title": "Istanbul City Tour", "description": "Blue Mosque, Hagia Sophia, Grand Bazaar." },
+      { "day": 3, "title": "Bosphorus Cruise", "description": "Sightseeing cruise along the Bosphorus." },
+      { "day": 4, "title": "Fly to Cappadocia", "description": "Domestic flight, check in, evening free." },
+      { "day": 5, "title": "Hot Air Balloon Ride", "description": "Sunrise balloon ride over Cappadocia valleys." },
+      { "day": 6, "title": "Underground Cities", "description": "Visit Goreme Open Air Museum and underground cities." },
+      { "day": 7, "title": "Departure", "description": "Fly back to Istanbul and connect to return flight." }
+    ],
+    "faqs": [
+      { "question": "Is the visa included?", "answer": "We assist with the Turkey e-visa application; the visa fee is separate." }
+    ]
+  }
+]

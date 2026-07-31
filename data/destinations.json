@@ -1,0 +1,8 @@
+[
+  { "slug": "hunza", "name": "Hunza Valley", "airportCode": "ISB → HZE", "region": "Domestic", "gradient": "from-[#3A5A78] via-[#8AA7BE] to-[#D8C9A3]", "packageCount": 6, "priceFrom": 34999 },
+  { "slug": "skardu", "name": "Skardu", "airportCode": "ISB → SKD", "region": "Domestic", "gradient": "from-[#2F5A44] via-[#6B9A72] to-[#E8D8A8]", "packageCount": 8, "priceFrom": 29499 },
+  { "slug": "fairy-meadows", "name": "Fairy Meadows", "airportCode": "ISB → FMD", "region": "Domestic", "gradient": "from-[#5B4A3F] via-[#A67C52] to-[#EAD3A0]", "packageCount": 4, "priceFrom": 22000 },
+  { "slug": "naran-kaghan", "name": "Naran Kaghan", "airportCode": "ISB → NRN", "region": "Domestic", "gradient": "from-[#3E4A63] via-[#7C93B0] to-[#DCCBA2]", "packageCount": 10, "priceFrom": 18500 },
+  { "slug": "turkey", "name": "Turkey", "airportCode": "ISB → IST", "region": "International", "gradient": "from-[#4A3F5B] via-[#8C7BA6] to-[#E3D2AC]", "packageCount": 3, "priceFrom": 199000 },
+  { "slug": "dubai", "name": "Dubai", "airportCode": "ISB → DXB", "region": "International", "gradient": "from-[#264653] via-[#5A9199] to-[#E1CFA0]", "packageCount": 5, "priceFrom": 149000 }
+]
